@@ -2,6 +2,7 @@
 # Create the bucket once, outside this configuration, then:
 #   cp backend.tf.example backend.tf
 #   terraform init -migrate-state
+# Practice PR - no functional change
 
 terraform {
   backend "s3" {
